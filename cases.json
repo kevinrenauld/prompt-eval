@@ -1,0 +1,5 @@
+[
+ {"name":"classification", "prompt":"Classify a failed login as security or billing; return JSON with category", "response":"{\"category\":\"security\"}", "expected":{"category":"security"}},
+ {"name":"invalid format", "prompt":"Return JSON with category billing", "response":"billing", "expected":{"category":"billing"}},
+ {"name":"wrong category", "prompt":"Classify an invoice issue", "response":"{\"category\":\"security\"}", "expected":{"category":"billing"}}
+]
